@@ -1,0 +1,178 @@
+*{
+    font-family: "Mozilla Headline", sans-serif;
+}
+
+/*---------------Inicio da estilização do Cadastro---------------*/
+
+    .padrao{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        width: 99vw;
+        height: 97vh;  
+        background-color: #f5f5f5;
+    }
+
+    form{
+        text-align: left;
+        background-color: #F97300;
+        box-shadow: 7px 10px 15px rgba(0, 0, 0, 0.5);
+        border-radius: 15px;
+        width: 380px;
+        height: 320px;
+        padding: 0px;
+        padding-left: 15px;
+    }
+
+    form h2{
+        font-size: 40px;
+        margin-top: 20px;
+    }
+
+    form p{
+        font-size: 20px;
+    }
+
+    form input{
+        border-radius: 5px;
+        margin-top: 5px;
+        border: none;
+        background-color: #f5f5f5;
+        padding: 4px;
+        box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.5);
+        border: none; /* Remove a borda */
+        outline: none; /* Remove o contorno ao focar */
+    }
+
+    form .campo{
+        margin-bottom: 7px;
+        width: 22.5vw;
+    }
+
+    form #botao{
+        font-size: 17px;
+        padding: 5px;
+        width: 7vw;
+    }
+
+    form #botao:hover{
+        color: #F97300;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    form p{
+        margin: 0px;
+    }
+
+/*---------------Fim da estilização do Cadastro---------------*/
+
+/*---------------Inicio da estilização do Checkup de salvamento---------------*/
+
+    .resultado{
+        text-align: center;
+        background-color: #F97300;
+        box-shadow: 7px 10px 15px rgba(0, 0, 0, 0.5);
+        border-radius: 15px;
+        width: 700px;
+        height: 165px;
+        padding: 0px;
+    }
+
+    .resultado h1{
+        font-size: 40px;
+    }
+
+    .resultado button{
+        border-radius: 5px;
+        border: none;
+        font-size: 17px;
+        padding: 8px;
+        box-shadow: 7px 10px 15px rgba(0, 0, 0, 0.5);
+    }
+
+    .resultado a{
+        text-decoration: none;
+        color: black;
+    }
+
+    .resultado a:hover{
+        color: #F97300;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    #botoes{
+        display: flex;
+        justify-content: center;
+    }
+
+/*---------------Fim da estilização do Checkup de salvamento---------------*/
+
+/*---------------Incio da estilização da lista---------------*/
+
+    #listagem{
+        background-color: #ffff;
+        width: 99vw;
+        height: 97vh;  
+        margin: 0;
+    }
+
+    footer{
+        text-align: center;
+        background-color: #F97300;
+        margin: 0;
+        margin-bottom: 15px;
+        width: 100.5%;
+        padding: 5px;
+    }
+
+    #tabela{
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .card{
+        border-radius: 8px;
+        padding: 15px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+
+    .registros{
+        margin-left: 8px;
+        border: none;
+        padding-bottom: 7px;
+        padding-top: 7px;
+        background-color: #DDDAD0;
+        width: 45vh;
+    }
+
+    #reg1{
+        border-top-right-radius: 5px;
+    }
+
+    #reg3{
+        border-bottom-right-radius: 5px;
+    }
+
+    .registros strong{
+        background-color: #F97300;
+        padding: 7px;
+    }
+
+    #dado1{
+        padding-right: 5vh;
+        border-top-left-radius: 5px;
+    }
+    #dado2{
+        padding-right: 1.2vh;
+    }
+    #dado3{
+        padding-right: 1.5vh;
+        border-bottom-left-radius: 5px;
+    }
+/*---------------Fim da estilização da lista---------------*/
